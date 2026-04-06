@@ -7,7 +7,7 @@ git add .
 # 3. Faire un commit
 git commit -m "Initial commit - projet churn app"
 # 4. Lier le projet à Github
-https://github.com/ton-username/churn-prediction-app.git
+https://github.com/Empereur242/Projet_Churn_2026_St.git
 # 5. Envoyer le projet
 git branch -M main
 git push -u origin main
