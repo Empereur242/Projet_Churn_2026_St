@@ -1,0 +1,3 @@
+venv\Scripts\activate
+pip install -r requirements.txt # Créer le fichier s'il n'existe pas déjà
+python -m streamlit run app_churn_st.py
