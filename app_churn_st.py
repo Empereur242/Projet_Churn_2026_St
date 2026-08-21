@@ -427,7 +427,7 @@ elif page == "📊 Évaluation":
             ax2.set_facecolor("#12151e")
             for sp in ax2.spines.values(): sp.set_edgecolor("#2a2d3a")
             ax2.tick_params(colors="#9ca3af")
-            RocCurveDisplay.from_estimator(model, X_ev, y_ev, ax=ax2, color="#f5a623")
+            RocCurveDisplay.from_estimator(model, X_ev, y_ev, ax=ax2)
             ax2.plot([0, 1], [0, 1], linestyle="--", color="#4b5563")
             ax2.set_title(f"Courbe ROC — {label}", color="#e8e4dc")
             ax2.set_xlabel("Taux de faux positifs", color="#9ca3af")
